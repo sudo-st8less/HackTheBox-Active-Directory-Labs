@@ -1,0 +1,33 @@
+# INCOMPLETE sections — held back from public repo
+# Canvas source files
+obsidian/274 Kerberos Double Hop Problem.canvas
+obsidian/275 Bleeding Edge Vulnerabilities.canvas
+obsidian/276 Misc Misconfigurations.canvas
+obsidian/277 Domain Trusts Primer.canvas
+obsidian/278 Attacking Domain Trusts - Child -> Parent Trusts - from Windows.canvas
+obsidian/279 Attacking Domain Trusts - Child -> Parent Trusts - from Linux.canvas
+obsidian/280 Attacking Domain Trusts - Cross-Forest Trust Abuse - from Windows.canvas
+obsidian/281 Attacking Domain Trusts - Cross-Forest Trust Abuse - from Linux.canvas
+obsidian/282 Hardening Active Directory.canvas
+obsidian/283 Additional AD Auditing Techniques.canvas
+obsidian/284 AD Enumeration & Attacks - Skills Assessment Part I.canvas
+obsidian/285 AD Enumeration & Attacks - Skills Assessment Part II.canvas
+obsidian/286 Beyond this Module.canvas
+
+# Local-only progress tracker
+INCOMPLETE.md
+
+# Matching walkthrough markdown (when generated)
+Kerberos-Double-Hop-Problem.md
+Bleeding-Edge-Vulnerabilities.md
+Misc-Misconfigurations.md
+Domain-Trusts-Primer.md
+Attacking-Domain-Trusts-Child-to-Parent-Trusts-from-Windows.md
+Attacking-Domain-Trusts-Child-to-Parent-Trusts-from-Linux.md
+Attacking-Domain-Trusts-Cross-Forest-Trust-Abuse-from-Windows.md
+Attacking-Domain-Trusts-Cross-Forest-Trust-Abuse-from-Linux.md
+Hardening-Active-Directory.md
+Additional-AD-Auditing-Techniques.md
+AD-Enumeration-and-Attacks-Skills-Assessment-Part-I.md
+AD-Enumeration-and-Attacks-Skills-Assessment-Part-II.md
+Beyond-this-Module.md
