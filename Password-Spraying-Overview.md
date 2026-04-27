@@ -10,7 +10,7 @@
 
 ### Password Spraying Overview
 
-notes
+
 
 Spray = one common password across many users (the inverse of brute force). Reduces lockouts but doesn't eliminate them — `must` know or guess the lockout policy.
 

@@ -10,7 +10,7 @@
 
 ### Living Off the Land
 
-notes
+
 
 Enumerate using only what's already on the host — useful on managed workstations / VDIs without internet, or for stealth.
 
@@ -22,7 +22,7 @@ Enumerate using only what's already on the host — useful on managed workstatio
 
 ### Basic Host & Network Recon
 
-notes
+
 
 | Command | Result |
 |---|---|
@@ -43,7 +43,7 @@ notes
 
 ### Harnessing PowerShell
 
-notes
+
 
 | Cmd-Let | Description |
 |---|---|
@@ -76,7 +76,7 @@ Note: the `powershell.exe -version 2` invocation itself logs once before the new
 
 ### Checking Defenses
 
-notes
+
 
 Firewall:
 
@@ -116,7 +116,7 @@ Other-user check (avoid trampling someone's RDP session):
 
 ### Network Information
 
-notes
+
 
 | Command | Description |
 |---|---|
@@ -135,7 +135,7 @@ notes
 
 ### WMI
 
-notes
+
 
 | Command | Description |
 |---|---|
@@ -161,7 +161,7 @@ Trust enumeration:
 
 ### Net Commands
 
-notes
+
 
 Heavy EDR target. `net1` = same binary as `net`, may bypass naive monitoring strings.
 
@@ -189,7 +189,7 @@ Heavy EDR target. `net1` = same binary as `net`, may bypass naive monitoring str
 
 ### dsquery
 
-notes
+
 
 `C:\Windows\System32\dsquery.dll` ships on modern Windows. Needs admin/SYSTEM context.
 

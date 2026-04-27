@@ -7,7 +7,9 @@
 <br> 
 
 
--Adding these repos is a work in progress, there are hundreds of pages of notes I'm rereading and editing before commit
+-Adding these is a work in progress
+
+-Every repo has an /obsidian folder with the Obsidian .canvas files for a more visual approach
 
 -I've partially censored the actual flag text in an effort to avoid scraping and pissing HTB off, but the process to find it yourself is documented thoroughly.
 

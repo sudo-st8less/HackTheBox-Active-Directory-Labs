@@ -10,7 +10,7 @@
 
 ### ACL Abuse Tactics
 
-notes
+
 
 Attack chain: `wley` (creds from Responder + hashcat) → ForceChangePassword `damundsen` → GenericWrite `Help Desk Level 1` → nested into `Information Technology` → GenericAll `adunn` → DCSync.
 
@@ -22,7 +22,7 @@ Attack chain: `wley` (creds from Responder + hashcat) → ForceChangePassword `d
 
 ### Force Change damundsen's Password (as wley)
 
-notes
+
 
 Build PSCredential for wley:
 
@@ -55,7 +55,7 @@ Force-reset:
 
 ### Add damundsen to Help Desk Level 1 (GenericWrite)
 
-notes
+
 
 Build damundsen creds, add to group:
 
@@ -81,7 +81,7 @@ Verify:
 
 ### Targeted Kerberoast adunn (GenericAll → set fake SPN)
 
-notes
+
 
 Set arbitrary SPN on the target via `Set-DomainObject`:
 

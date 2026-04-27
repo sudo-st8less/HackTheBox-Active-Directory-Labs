@@ -10,7 +10,7 @@
 
 ### LLMNR/NBT-NS Poisoning - from Windows
 
-notes
+
 
 `Inveigh` = Responder for Windows. PowerShell version is legacy; `InveighZero` is the maintained C# port. Both live in `C:\Tools` on the lab Windows host.
 

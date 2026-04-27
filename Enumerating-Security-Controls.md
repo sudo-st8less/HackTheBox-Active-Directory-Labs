@@ -10,7 +10,7 @@
 
 ### Enumerating Security Controls
 
-notes
+
 
 Map defenses before launching tools — pick AV-evasive paths, blend in where possible.
 
@@ -22,7 +22,7 @@ Map defenses before launching tools — pick AV-evasive paths, blend in where po
 
 ### Windows Defender
 
-notes
+
 
 Quick status check:
 
@@ -42,7 +42,7 @@ Quick status check:
 
 ### AppLocker
 
-notes
+
 
 Microsoft application allowlist. Common config blocks `cmd.exe` + `powershell.exe` from non-admin paths but leaves alt PowerShell binaries alone (`%SystemRoot%\SysWOW64\WindowsPowerShell\v1.0\powershell.exe`, `PowerShell_ISE.exe`).
 
@@ -58,7 +58,7 @@ Microsoft application allowlist. Common config blocks `cmd.exe` + `powershell.ex
 
 ### PowerShell Constrained Language Mode
 
-notes
+
 
 Locks COM, .NET types, classes, etc.
 
@@ -78,7 +78,7 @@ Returns `ConstrainedLanguage` if locked down, `FullLanguage` if not.
 
 ### LAPS
 
-notes
+
 
 Microsoft Local Administrator Password Solution = randomized + rotated local admin passwords. `LAPSToolkit` to audit + abuse:
 

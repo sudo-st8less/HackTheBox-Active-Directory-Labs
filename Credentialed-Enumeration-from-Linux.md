@@ -10,7 +10,7 @@
 
 ### Credentialed Enumeration - from Linux
 
-notes
+
 
 Credentials for the section: `forend:Klmcargo2`. Targets DC at 172.16.5.5.
 
@@ -22,7 +22,7 @@ Credentials for the section: `forend:Klmcargo2`. Targets DC at 172.16.5.5.
 
 ### CrackMapExec
 
-notes
+
 
 Protocols: `mssql / smb / ssh / winrm`. Common SMB flags:
 - `-u USER -p PASS` auth
@@ -80,7 +80,7 @@ Output → `/tmp/cme_spider_plus/<ip>.json`.
 
 ### SMBMap
 
-notes
+
 
 Quick share/perms check:
 
@@ -104,7 +104,7 @@ Recursive dir listing on a share:
 
 ### rpcclient
 
-notes
+
 
 Null session bind:
 
@@ -137,7 +137,7 @@ Pipe queries via `-c` for grep-friendly output:
 
 ### Impacket Toolkit
 
-notes
+
 
 `psexec.py` — uploads service to ADMIN$, executes as SYSTEM:
 
@@ -165,7 +165,7 @@ Trade-off: psexec = louder + SYSTEM. wmiexec = stealthier + user-context but gen
 
 ### Windapsearch
 
-notes
+
 
 Standard enum:
 
@@ -186,7 +186,7 @@ Standard enum:
 
 ### BloodHound.py
 
-notes
+
 
 Ingestor for non-domain-joined Linux. `-c all` collects everything:
 

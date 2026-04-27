@@ -10,7 +10,7 @@
 
 ### Access Control List (ACL) Abuse Primer
 
-notes
+
 
 ACL = list defining who can access an object and at what level. Each entry = ACE.
 
@@ -45,7 +45,7 @@ ACLs evaluate top-to-bottom, stopping on first deny.
 
 ### Why ACEs Matter
 
-notes
+
 
 Vuln scanners can't detect ACL misconfigs. They go unaudited for years in large/complex envs. Common Active Directory abuses (all enumerable in BloodHound, all abusable with PowerView):
 

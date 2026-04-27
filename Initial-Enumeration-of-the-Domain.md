@@ -10,7 +10,7 @@
 
 ### Initial Enumeration of the Domain
 
-notes
+
 
 Internal pentest: 172.16.5.0/23 only, grey-box, non-evasive, optional `htb-student` AD account but starting unauthenticated.
 

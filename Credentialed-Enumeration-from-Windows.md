@@ -10,7 +10,7 @@
 
 ### ActiveDirectory PowerShell Module
 
-notes
+
 
 Built-in admin module — 147 cmdlets. Stealthier than dropping tools.
 
@@ -63,7 +63,7 @@ Groups + group details + members:
 
 ### PowerView
 
-notes
+
 
 Functions cheat sheet:
 
@@ -145,7 +145,7 @@ SPN-set users (Kerberoast targets):
 
 ### SharpView
 
-notes
+
 
 .NET port of PowerView (BC-Security maintained Empire 4 fork). Useful when PowerShell is restricted.
 
@@ -162,7 +162,7 @@ notes
 
 ### Snaffler
 
-notes
+
 
 Hunts shares for credentials/sensitive files in the domain context.
 
@@ -182,7 +182,7 @@ Flags: `-s` = console, `-d` = domain, `-o` = log, `-v data` = data only (best si
 
 ### BloodHound (SharpHound from Windows)
 
-notes
+
 
 Run from domain-joined Windows or any Windows host that can reach the domain:
 

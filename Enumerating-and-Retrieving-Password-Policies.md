@@ -10,7 +10,7 @@
 
 ### Password Policy - from Linux (Credentialed)
 
-notes
+
 
 CrackMapExec with valid creds:
 
@@ -26,7 +26,7 @@ CrackMapExec with valid creds:
 
 ### Password Policy - from Linux (SMB NULL Session)
 
-notes
+
 
 `rpcclient` null session — works on legacy / upgraded-in-place DCs:
 
@@ -72,7 +72,7 @@ Tool→port quick ref:
 
 ### Password Policy - Null Session from Windows
 
-notes
+
 
 Establish null session:
 
@@ -95,7 +95,7 @@ Common errors:
 
 ### Password Policy - LDAP Anonymous Bind from Linux
 
-notes
+
 
 Legacy config (pre-Server 2003 default). Pull policy fields with `ldapsearch`:
 
@@ -115,7 +115,7 @@ Key fields: `minPwdLength`, `lockoutThreshold`, `pwdProperties` (1 = complexity 
 
 ### Password Policy - from Windows
 
-notes
+
 
 Built-in `net.exe`:
 
@@ -140,7 +140,7 @@ PowerView:
 
 ### Analyzing the Policy
 
-notes
+
 
 INLANEFREIGHT.LOCAL example:
 - Min length: 8

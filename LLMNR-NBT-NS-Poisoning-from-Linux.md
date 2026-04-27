@@ -10,7 +10,7 @@
 
 ### LLMNR/NBT-NS Poisoning - from Linux
 
-notes
+
 
 LLMNR (UDP 5355) + NBT-NS (UDP 137) are fallbacks when DNS fails. Any host on the segment can answer — Responder spoofs the authoritative answer, victim sends NTLMv2 challenge/response, attacker captures + cracks.
 

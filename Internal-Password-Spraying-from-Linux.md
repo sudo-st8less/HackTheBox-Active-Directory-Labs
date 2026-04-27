@@ -10,7 +10,7 @@
 
 ### Internal Password Spraying - from Linux
 
-notes
+
 
 `rpcclient` one-liner — successful logon prints `Authority Name`:
 
@@ -50,7 +50,7 @@ Validate hits:
 
 ### Local Administrator Password Reuse
 
-notes
+
 
 Spray local admin NT hash across the subnet — gold image / shared local-admin password. `--local-auth` = single login attempt per host (no domain lockout risk):
 

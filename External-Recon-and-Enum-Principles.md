@@ -10,7 +10,7 @@
 
 ### External Recon and Enumeration Principles
 
-notes
+
 
 Goal: validate scope, find publicly accessible info / breach data that aids the internal test.
 

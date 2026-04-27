@@ -10,7 +10,7 @@
 
 ### Kerberoasting Overview
 
-notes
+
 
 Service Principal Names (SPNs) map services to accounts. Any domain user can request a TGS for an SPN-bound account. The TGS-REP is encrypted with the account's NTLM hash → crackable offline with hashcat -m 13100.
 
@@ -36,7 +36,7 @@ Note: cracking is slow vs NTLM. Strong passwords may resist any reasonable wordl
 
 ### Performing the Attack with GetUserSPNs.py
 
-notes
+
 
 Install Impacket (already present on lab Parrot host):
 

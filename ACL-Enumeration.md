@@ -10,7 +10,7 @@
 
 ### Enumerating ACLs with PowerView
 
-notes
+
 
 `Find-InterestingDomainAcl` blasts way too much data — start from a known-controlled user and dig forward.
 
@@ -87,7 +87,7 @@ Look for `DS-Replication-Get-Changes` + `DS-Replication-Get-Changes-In-Filtered-
 
 ### Enumerating ACLs with BloodHound
 
-notes
+
 
 Set the user as starting node. Under `Node Info → Outbound Control Rights`:
 - `First Degree Object Control` = direct rights

@@ -10,7 +10,7 @@
 
 ### Scenario
 
-notes
+
 
 Engagement: pentest interns at `CAT-5 Security` running an internal pentest against `Inlanefreight`. Goals: domain enum, credential discovery, lateral movement, privilege escalation, capture DA creds. Final assessment = two internal pentests against Inlanefreight (external breach + internal foothold scenarios).
 
@@ -22,7 +22,7 @@ Engagement: pentest interns at `CAT-5 Security` running an internal pentest agai
 
 ### Assessment Scope
 
-notes
+
 
 In-scope:
 
@@ -48,7 +48,7 @@ Out of scope:
 
 ### Methods Used
 
-notes
+
 
 External info gathering = passive only against internet-facing surface — no port scans / active probes against the public site.
 

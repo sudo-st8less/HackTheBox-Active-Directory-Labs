@@ -10,7 +10,7 @@
 
 ### Tools of the Trade
 
-notes
+
 
 Windows host tools live in `C:\Tools`. Linux host tools sit in the `htb-student` PATH or `/opt/`.
 

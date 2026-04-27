@@ -10,7 +10,7 @@
 
 ### Password Spraying - Making a Target User List
 
-notes
+
 
 Source the user list from one of:
 - SMB NULL session → full domain user dump
@@ -28,7 +28,7 @@ Always log: targeted accounts, DC used, timestamp, password tried — both for d
 
 ### SMB NULL Session to Pull User List
 
-notes
+
 
 `enum4linux` users (filter to flat list):
 
@@ -61,7 +61,7 @@ notes
 
 ### LDAP Anonymous Users
 
-notes
+
 
 `ldapsearch` filtered:
 
@@ -85,7 +85,7 @@ notes
 
 ### Kerbrute User Enumeration
 
-notes
+
 
 Kerberos pre-auth = no Win event 4625, no lockout for username probes (only `4768` if Kerberos logging on):
 
@@ -101,7 +101,7 @@ Kerberos pre-auth = no Win event 4625, no lockout for username probes (only `476
 
 ### Credentialed User Enum
 
-notes
+
 
 ```diff
 + $ sudo crackmapexec smb 172.16.5.5 -u htb-student -p Academy_student_AD! --users

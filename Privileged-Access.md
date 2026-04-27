@@ -10,7 +10,7 @@
 
 ### Privileged Access
 
-notes
+
 
 If you don't have local admin yet, look for: `RDP`, `WinRM` (PSRemoting), or `SQL sysadmin` access. BloodHound edges:
 
@@ -28,7 +28,7 @@ If you don't have local admin yet, look for: `RDP`, `WinRM` (PSRemoting), or `SQ
 
 ### Remote Desktop
 
-notes
+
 
 Enumerate Remote Desktop Users group via PowerView:
 
@@ -52,7 +52,7 @@ Connect: `xfreerdp` / `Remmina` / `mstsc.exe`.
 
 ### WinRM
 
-notes
+
 
 Enumerate Remote Management Users group:
 
@@ -95,7 +95,7 @@ From Linux — `evil-winrm`:
 
 ### SQL Server Admin
 
-notes
+
 
 Often find SQL creds via Kerberoast, LLMNR/NBT-NS poisoning, password spray, or Snaffler hits on `web.config` connection strings.
 

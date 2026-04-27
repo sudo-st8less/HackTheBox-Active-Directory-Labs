@@ -10,7 +10,7 @@
 
 ### Kerberoasting - from Windows
 
-notes
+
 
 Several methods from a domain-joined Windows host: built-in `setspn.exe` + Mimikatz, PowerView, Rubeus.
 

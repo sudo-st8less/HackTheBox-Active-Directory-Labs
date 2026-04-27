@@ -10,7 +10,7 @@
 
 ### Internal Password Spraying - from Windows
 
-notes
+
 
 `DomainPasswordSpray.ps1` (from a domain-joined host) auto-pulls the user list + lockout policy + skips near-lockout accounts:
 
@@ -31,7 +31,7 @@ Kerbrute also works from Windows (binary in `C:\Tools`).
 
 ### Mitigations
 
-notes
+
 
 | Technique | Description |
 |---|---|
@@ -48,7 +48,7 @@ notes
 
 ### Detection
 
-notes
+
 
 Watch for:
 - Many lockouts in short window
@@ -65,7 +65,7 @@ Watch for:
 
 ### External Spraying Targets
 
-notes
+
 
 Common AD-backed external portals worth spraying:
 - O365

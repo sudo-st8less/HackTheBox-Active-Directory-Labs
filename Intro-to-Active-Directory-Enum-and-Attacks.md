@@ -10,7 +10,7 @@
 
 ### Introduction to Active Directory Enumeration & Attacks
 
-notes
+
 
 `Active Directory` (AD) — Windows directory service, released with Server 2000. Built on x.500/LDAP. Centralized management of users, computers, groups, GPOs, trusts. Provides authentication, authorization, accounting in Windows enterprise environments.
 
@@ -28,7 +28,7 @@ Must be comfortable enumerating/attacking AD from both Linux and Windows — som
 
 ### Real-World Examples
 
-notes
+
 
 | Scenario | Path |
 |---|---|
@@ -44,7 +44,7 @@ notes
 
 ### Connecting to the Lab Hosts
 
-notes
+
 
 FreeRDP to Windows attack host (`MS01`):
 
