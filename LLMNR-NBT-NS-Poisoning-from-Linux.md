@@ -64,11 +64,11 @@ Crack NTLMv2 with mode 5600:
 + $ hashcat -m 5600 forend_ntlmv2 /usr/share/wordlists/rockyou.txt
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### LLMNR/NBT-NS Poisoning Exercise
 

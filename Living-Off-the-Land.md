@@ -14,11 +14,11 @@ notes
 
 Enumerate using only what's already on the host — useful on managed workstations / VDIs without internet, or for stealth.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Basic Host & Network Recon
 
@@ -35,11 +35,11 @@ notes
 | `echo %logonserver%` | Logon DC (CMD) |
 | `systeminfo` | Everything above in one call (fewer log entries) |
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Harnessing PowerShell
 
@@ -68,11 +68,11 @@ PowerShell downgrade — v2 has no Script Block Logging:
 
 Note: the `powershell.exe -version 2` invocation itself logs once before the new shell starts.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Checking Defenses
 
@@ -108,11 +108,11 @@ Other-user check (avoid trampling someone's RDP session):
 + PS> qwinsta
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Network Information
 
@@ -127,11 +127,11 @@ notes
 
 `arp -a` + `route print` are stealth gold for black-box internal — they reveal layer-3 paths to other segments without sending any packets.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### WMI
 
@@ -153,11 +153,11 @@ Trust enumeration:
 + PS> wmic ntdomain get Caption,Description,DnsForestName,DomainName,DomainControllerAddress
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Net Commands
 
@@ -181,11 +181,11 @@ Heavy EDR target. `net1` = same binary as `net`, may bypass naive monitoring str
 | `net view /domain` | Domain hosts |
 | `net view \\computer /ALL` | Shares on host |
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### dsquery
 
@@ -227,11 +227,11 @@ OID match rules:
 
 Logical operators in LDAP filters: `&` (AND), `|` (OR), `!` (NOT).
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Living Off the Land Exercise
 

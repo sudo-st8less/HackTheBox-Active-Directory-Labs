@@ -14,11 +14,11 @@ notes
 
 Engagement: pentest interns at `CAT-5 Security` running an internal pentest against `Inlanefreight`. Goals: domain enum, credential discovery, lateral movement, privilege escalation, capture DA creds. Final assessment = two internal pentests against Inlanefreight (external breach + internal foothold scenarios).
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Assessment Scope
 
@@ -40,11 +40,11 @@ Out of scope:
 - Anything outside the listed targets
 - Active attacks against the real-world `inlanefreight.com` site
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Methods Used
 

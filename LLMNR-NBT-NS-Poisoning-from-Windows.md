@@ -61,11 +61,11 @@ Mitigation (MITRE T1557.001):
 
 Detection: monitor UDP 5355 + 137, inject false LLMNR/NBNS broadcasts and alert on responses, watch event IDs 4697 / 7045, and registry `HKLM\Software\Policies\Microsoft\Windows NT\DNSClient\EnableMulticast`.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Inveigh Exercise
 

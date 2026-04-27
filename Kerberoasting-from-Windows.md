@@ -68,11 +68,11 @@ Crack:
 
 Note: hashcat doesn't like the CSV header — strip the column line and surrounding quotes before cracking.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Kerberoasting from Windows Exercise
 

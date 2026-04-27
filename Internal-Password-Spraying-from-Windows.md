@@ -23,11 +23,11 @@ notes
 
 Kerbrute also works from Windows (binary in `C:\Tools`).
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Mitigations
 
@@ -40,11 +40,11 @@ notes
 | `Reduce Impact` | Separate admin accounts, app-specific perms, network segmentation. |
 | `Password Hygiene` | Educate on passphrases; password filter to block months/seasons/company name/dictionary words. |
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Detection
 
@@ -57,11 +57,11 @@ Watch for:
 - Domain Controller security log: many `4625` (failed logon)
 - LDAP-targeted spray: `4771` (Kerberos pre-auth failed) — needs Kerberos logging enabled
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### External Spraying Targets
 
@@ -77,11 +77,11 @@ Common AD-backed external portals worth spraying:
 - VPN portals (Citrix, SonicWall, OpenVPN, Fortinet)
 - Custom AD-backed web apps
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Internal Spray from Windows Exercise
 

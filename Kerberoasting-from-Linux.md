@@ -28,11 +28,11 @@ Tools: `GetUserSPNs.py`, `setspn.exe + Mimikatz`, `PowerView`, `Rubeus`.
 
 Note: cracking is slow vs NTLM. Strong passwords may resist any reasonable wordlist — drop finding to medium-risk if uncrackable.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Performing the Attack with GetUserSPNs.py
 
@@ -84,11 +84,11 @@ Validate cracked creds:
 + $ sudo crackmapexec smb 172.16.5.5 -u sqldev -p database!
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Kerberoasting from Linux Exercise
 

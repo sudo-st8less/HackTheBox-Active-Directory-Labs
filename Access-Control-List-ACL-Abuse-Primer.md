@@ -37,11 +37,11 @@ Each ACE has 4 components:
 
 ACLs evaluate top-to-bottom, stopping on first deny.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Why ACEs Matter
 
@@ -79,11 +79,11 @@ Common attack scenarios:
 
 Some ACL abuse is "destructive" (changing user passwords). Get written client approval before performing, document everything, revert/clean up.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### ACL Abuse Primer Exercise
 

@@ -20,11 +20,11 @@ Source the user list from one of:
 
 Always log: targeted accounts, DC used, timestamp, password tried — both for deduping and for crosscheck if accounts lock.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### SMB NULL Session to Pull User List
 
@@ -53,11 +53,11 @@ notes
 + $ crackmapexec smb 172.16.5.5 --users
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### LDAP Anonymous Users
 
@@ -77,11 +77,11 @@ notes
 + $ ./windapsearch.py --dc-ip 172.16.5.5 -u "" -U
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Kerbrute User Enumeration
 
@@ -93,11 +93,11 @@ Kerberos pre-auth = no Win event 4625, no lockout for username probes (only `476
 + $ kerbrute userenum -d inlanefreight.local --dc 172.16.5.5 /opt/jsmith.txt
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Credentialed User Enum
 
@@ -107,11 +107,11 @@ notes
 + $ sudo crackmapexec smb 172.16.5.5 -u htb-student -p Academy_student_AD! --users
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Password Spraying Target User List Exercise
 

@@ -14,11 +14,11 @@ notes
 
 Credentials for the section: `forend:Klmcargo2`. Targets DC at 172.16.5.5.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### CrackMapExec
 
@@ -72,11 +72,11 @@ Spider readable share for files:
 
 Output → `/tmp/cme_spider_plus/<ip>.json`.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### SMBMap
 
@@ -96,11 +96,11 @@ Recursive dir listing on a share:
 + $ smbmap -u forend -p Klmcargo2 -d INLANEFREIGHT.LOCAL -H 172.16.5.5 -R 'Department Shares' --dir-only
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### rpcclient
 
@@ -129,11 +129,11 @@ Pipe queries via `-c` for grep-friendly output:
 + $ rpcclient -U "" -N 172.16.5.5 -c "enumdomusers" | grep -i 0x492
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Impacket Toolkit
 
@@ -157,11 +157,11 @@ notes
 
 Trade-off: psexec = louder + SYSTEM. wmiexec = stealthier + user-context but generates per-command `4688` events.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Windapsearch
 
@@ -178,11 +178,11 @@ Standard enum:
 
 `--da` = Domain Admins members. `-PU` = recursive privileged users (catches nested group inheritance — gold for reporting).
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### BloodHound.py
 
@@ -209,11 +209,11 @@ Default UI creds: `neo4j:HTB_@cademy_stdnt!`. Zip JSON, drag in via `Upload Data
 
 Cheat sheet for ad-hoc queries: [hausec Cypher cheatsheet](https://hausec.com/2019/09/09/bloodhound-cypher-cheatsheet/). Tool ref: [WADComs](https://wadcoms.github.io/).
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Credentialed Enum from Linux Exercise
 

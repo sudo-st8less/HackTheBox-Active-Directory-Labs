@@ -55,11 +55,11 @@ Groups + group details + members:
 + PS> Get-ADGroupMember -Identity "Backup Operators"
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### PowerView
 
@@ -137,11 +137,11 @@ SPN-set users (Kerberoast targets):
 + PS> Get-DomainUser -SPN -Properties samaccountname,ServicePrincipalName
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### SharpView
 
@@ -154,11 +154,11 @@ notes
 + PS> .\SharpView.exe Get-DomainUser -Identity forend
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Snaffler
 
@@ -174,11 +174,11 @@ Hunts shares for credentials/sensitive files in the domain context.
 
 Flags: `-s` = console, `-d` = domain, `-o` = log, `-v data` = data only (best signal-to-noise). Color-codes finds (red = high value).
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### BloodHound (SharpHound from Windows)
 
@@ -196,11 +196,11 @@ Drop the resulting `.zip` into BloodHound GUI → run pre-built queries. Two kil
 - `Find Computers with Unsupported Operating Systems` — legacy Win7 / Server 2008 = potential MS08-067/EternalBlue
 - `Find Computers where Domain Users are Local Admin` — every account is local admin = quick foothold + memory dumping
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Credentialed Enum from Windows Exercise
 

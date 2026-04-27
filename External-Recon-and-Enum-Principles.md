@@ -66,11 +66,11 @@ Other useful tools:
 + $ trufflehog <repo or url>
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Exercise
 

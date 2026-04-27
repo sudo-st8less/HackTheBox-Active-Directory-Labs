@@ -20,11 +20,11 @@ If you don't have local admin yet, look for: `RDP`, `WinRM` (PSRemoting), or `SQ
 | `CanPSRemote` | WinRM / PSRemoting |
 | `SQLAdmin` | sysadmin on a SQL Server instance |
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Remote Desktop
 
@@ -44,11 +44,11 @@ BloodHound: search user → `Node Info → Execution Rights → Group Delegated 
 
 Connect: `xfreerdp` / `Remmina` / `mstsc.exe`.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### WinRM
 
@@ -87,11 +87,11 @@ From Linux — `evil-winrm`:
 + $ evil-winrm -i 10.129.201.234 -u forend
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### SQL Server Admin
 
@@ -129,11 +129,11 @@ PowerUpSQL — find instances + run queries:
 
 `xp_cmdshell` runs as the SQL service account — almost always has `SeImpersonatePrivilege`. Combine with `JuicyPotato` / `PrintSpoofer` / `RoguePotato` for SYSTEM.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Privileged Access Exercise
 

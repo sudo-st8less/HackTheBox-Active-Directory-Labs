@@ -42,11 +42,11 @@ Validate hits:
 + $ sudo crackmapexec smb 172.16.5.5 -u avazquez -p Password123
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Local Administrator Password Reuse
 
@@ -66,11 +66,11 @@ Variations to try:
 - Cross-domain reuse on trusts
 - LAPS = the fix
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Internal Password Spraying Exercise
 

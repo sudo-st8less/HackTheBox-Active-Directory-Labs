@@ -14,11 +14,11 @@ notes
 
 Map defenses before launching tools — pick AV-evasive paths, blend in where possible.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Windows Defender
 
@@ -34,11 +34,11 @@ Quick status check:
 
 `RealTimeProtectionEnabled : True` = Defender is live. Bypasses out of scope here, but Defender will eat PowerView by default.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### AppLocker
 
@@ -50,11 +50,11 @@ Microsoft application allowlist. Common config blocks `cmd.exe` + `powershell.ex
 + PS> Get-AppLockerPolicy -Effective | select -ExpandProperty RuleCollections
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### PowerShell Constrained Language Mode
 
@@ -70,11 +70,11 @@ Locks COM, .NET types, classes, etc.
 
 Returns `ConstrainedLanguage` if locked down, `FullLanguage` if not.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### LAPS
 

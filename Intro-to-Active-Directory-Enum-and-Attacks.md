@@ -20,11 +20,11 @@ Goal of an AD-focused engagement: gain a foothold, then escalate vertically/late
 
 Must be comfortable enumerating/attacking AD from both Linux and Windows — sometimes from a managed workstation or VDI ("living off the land").
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Real-World Examples
 
@@ -36,11 +36,11 @@ notes
 | 2 | SMB NULL → user list + password policy → spray `Spring@18` → BloodHound → found DA session on host → Rubeus pulled TGT → pass-the-ticket → DA + cross-domain takeover via nested groups. |
 | 3 | LinkedIn2Username + statistically-likely-usernames + Kerbrute userenum → 516 valid users → spray `Welcome2021` → BloodHound → all users had RDP to a single box → DomainPasswordSpray with `Fall2021` → Help Desk user with GenericAll on Enterprise Key Admins → Shadow Credentials → DCSync. |
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Connecting to the Lab Hosts
 

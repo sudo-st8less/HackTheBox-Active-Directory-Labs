@@ -73,11 +73,11 @@ Pivot to SYSTEM-level on a domain-joined host (MS08-067 / EternalBlue / BlueKeep
 
 Be aware: aggressive Nmap, vuln scripts, and tools like Inveigh/Responder are noisy. Communicate stealth requirements with the client up front.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Initial Enumeration Exercise
 

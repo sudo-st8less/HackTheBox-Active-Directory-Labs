@@ -18,11 +18,11 @@ CrackMapExec with valid creds:
 + $ crackmapexec smb 172.16.5.5 -u avazquez -p Password123 --pass-pol
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Password Policy - from Linux (SMB NULL Session)
 
@@ -64,11 +64,11 @@ Tool→port quick ref:
 | rpcclient | 135/TCP |
 | smbclient | 445/TCP |
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Password Policy - Null Session from Windows
 
@@ -87,11 +87,11 @@ Common errors:
 - 1326 = wrong password
 - 1909 = account locked
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Password Policy - LDAP Anonymous Bind from Linux
 
@@ -107,11 +107,11 @@ Legacy config (pre-Server 2003 default). Pull policy fields with `ldapsearch`:
 
 Key fields: `minPwdLength`, `lockoutThreshold`, `pwdProperties` (1 = complexity enabled).
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Password Policy - from Windows
 
@@ -132,11 +132,11 @@ PowerView:
 + PS> Get-DomainPolicy
 ```
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Analyzing the Policy
 
@@ -162,11 +162,11 @@ Default new-domain policy:
 | Account lockout threshold | 0 |
 | Reset lockout counter after | Not set |
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Enumerating & Retrieving Password Policies Exercise
 

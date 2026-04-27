@@ -79,11 +79,11 @@ Continue the chain:
 
 Look for `DS-Replication-Get-Changes` + `DS-Replication-Get-Changes-In-Filtered-Set` = DCSync.
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### Enumerating ACLs with BloodHound
 
@@ -100,11 +100,11 @@ Useful pre-built queries:
 - `Find AS-REP Roastable Users`
 - DCSync: search node → confirm `GetChanges` + `GetChangesAll`
 
-<br><br>
+<br>
 
 ---
 
-<br><br>
+<br>
 
 ### ACL Enumeration Exercise
 
